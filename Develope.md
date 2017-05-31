@@ -1,5 +1,6 @@
 SCABER 專案開發頁面 - 介紹用途
-SCABER developer page - usage of each files.
+
+(SCABER developer page - usage of each files.)
 ***
 # Client-service
 - `css/`
