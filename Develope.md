@@ -17,6 +17,7 @@ SCABER 專案開發頁面 - 介紹用途
         - `/road`: 規劃路線實作 (Google Map API)
         - `/security`: 基於安全性的 SCABER 服務的操作使用 (整套的功能測試)
         - `/waiting`: waiting channel 的監視器
+        - `/trip_launch`: 乘客與守護天使的共同頻道(目前以聊天室作為 prototype，每個人可以互通有無)
     - `intro.js`: 主要的靜態服務
         - `/`: landing page 
         - `/about`: 關於開發小組介紹
